@@ -10,8 +10,8 @@ export const ID_TYPES = ['V', 'E', 'P', 'G', 'J', 'C'];
 export const DEFAULT_BANK_DETAILS = {
   bank: "Banco Mercantil",
   code: "0105",
-  id: "J-123456789",
-  phone: "0414-123-4567"
+  id: "V-15816003",
+  phone: "0424-558-5474"
 };
 
 export const VENEZUELA_PHONE_PREFIXES = ['0412', '0414', '0424', '0416', '0426'];
